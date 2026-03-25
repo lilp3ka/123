@@ -1,0 +1,171 @@
+html {
+  box-sizing: border-box;
+}
+
+body {
+  background: #eee;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.people {
+  grid-template-columns: repeat(2, 100px);
+  justify-content: center;
+  gap: 30px 20px;
+  width: 100%;
+  max-width: 220px;
+  margin: 30px auto;
+  padding: 10px;
+  display: grid;
+}
+
+.person {
+  text-align: center;
+  transform-origin: center;
+  grid-template-rows: 100px auto;
+  justify-items: center;
+  width: 100px;
+  transition: transform .3s;
+  display: grid;
+  position: relative;
+}
+
+.person:hover {
+  z-index: 2;
+  transform: scale(1.2);
+}
+
+.person:hover .photo img {
+  border-radius: 25%;
+}
+
+.person:hover .extra {
+  opacity: 1;
+}
+
+.photo {
+  width: 100px;
+  height: 100px;
+  position: relative;
+}
+
+.photo img {
+  object-fit: cover;
+  border-radius: 50%;
+  width: 100%;
+  height: 100%;
+  transition: border-radius 1s;
+  display: block;
+}
+
+.rank {
+  color: #8b0000;
+  background: #fff;
+  border-radius: 50%;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  font-size: 12px;
+  font-weight: 700;
+  display: grid;
+  position: absolute;
+  top: 38px;
+  right: 6px;
+}
+
+.details {
+  justify-items: center;
+  row-gap: 4px;
+  margin-top: 8px;
+  display: grid;
+}
+
+.name {
+  color: #2f4f4f;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 14px;
+  text-decoration: none;
+}
+
+.extra {
+  color: #000;
+  opacity: 0;
+  grid-auto-flow: column;
+  column-gap: 6px;
+  font-size: 10px;
+  line-height: 12px;
+  transition: opacity 1s;
+  display: grid;
+}
+
+.sport:after {
+  content: ",";
+}
+
+.pay:before {
+  content: "$";
+}
+
+.pay:after {
+  content: "M";
+}
+
+@media (width >= 750px) {
+  .people {
+    grid-template-columns: repeat(2, 200px);
+    gap: 40px 30px;
+    max-width: 430px;
+  }
+
+  .person {
+    grid-template-rows: 200px auto;
+    width: 200px;
+  }
+
+  .photo {
+    width: 200px;
+    height: 200px;
+  }
+
+  .rank {
+    width: 32px;
+    height: 32px;
+    font-size: 16px;
+    top: 84px;
+    right: 10px;
+  }
+
+  .details {
+    row-gap: 9px;
+    margin-top: 8px;
+  }
+
+  .name {
+    font-size: 20px;
+    line-height: 23px;
+  }
+
+  .extra {
+    column-gap: 10px;
+    font-size: 18px;
+    line-height: 21px;
+  }
+}
+
+@media (width >= 1000px) {
+  .people {
+    grid-template-columns: repeat(4, 200px);
+    gap: 40px 30px;
+    max-width: 860px;
+  }
+}
+
+@media (width >= 1500px) {
+  .people {
+    grid-template-columns: repeat(4, 200px);
+    gap: 40px 30px;
+    max-width: 860px;
+  }
+}
+/*# sourceMappingURL=123.b1276d39.css.map */
